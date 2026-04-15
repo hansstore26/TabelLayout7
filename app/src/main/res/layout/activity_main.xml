@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tahfidz"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingTop="15dp"
+            android:padding="16dp"
+            android:background="#0F8A5F"
+            android:textColor="#FFFFFF"/>
+
+        <!-- CARD HIJAU -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#0F8A5F"
+            android:padding="20dp"
+            android:layout_margin="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="25 Hafalan"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- TABLE -->
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <!-- ROW 1 -->
+
+            <!-- ROW 2 -->
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="82dp"
+                android:background="#FFFFFF"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_weight="1"
+                    android:text="Al Waqi`ah\nSelasa, 10 Februari 2026"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:text=">"
+                    android:textSize="10sp" />
+            </TableRow>
+
+            <TableRow
+                android:background="#FFFFFF"
+                android:padding="16dp"
+                android:layout_marginTop="10dp">
+
+                <TextView
+                    android:layout_weight="1"
+                    android:text="Yasin\nSenin, 17 November 2025"/>
+
+                <TextView
+                    android:text=">"/>
+            </TableRow>
+
+            <!-- ROW 3 -->
+            <TableRow
+                android:background="#FFFFFF"
+                android:padding="16dp"
+                android:layout_marginTop="10dp">
+
+                <TextView
+                    android:layout_weight="2"
+                    android:text="An Naba'\nSelasa, 19 Agustus 2025"/>
+
+                <TextView android:text=">"/>
+            </TableRow>
+
+            <!-- ROW 4 -->
+            <TableRow
+                android:background="#FFFFFF"
+                android:padding="16dp"
+                android:layout_marginTop="10dp">
+
+                <TextView
+                    android:layout_weight="1"
+                    android:text="Al Zalzalah\nSelasa, 19 Agustus 2025"/>
+
+                <TextView android:text=">"/>
+            </TableRow>
+
+            <!-- ROW 5 -->
+            <TableRow
+                android:background="#FFFFFF"
+                android:padding="16dp"
+                android:layout_marginTop="10dp">
+
+                <TextView
+                    android:layout_weight="1"
+                    android:text="Al Kahfi -20\nMinggu, 18 Mei 2025"/>
+
+                <TextView android:text=">"/>
+            </TableRow>
+
+        </TableLayout>
+
+    </LinearLayout>
+
+</ScrollView>
